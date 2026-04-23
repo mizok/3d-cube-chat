@@ -19,7 +19,7 @@ It's basically a project which has:
 - Chat panel : It's a chat that I built using `socket.io`.
 - Clock panel : well, just a clock.
 
-Github Page: [https://mizok.github.io/3d-Cube-Chat/](https://mizok.github.io/3d-Cube-Chat/)
+Github Page: [https://mizok.github.io/3d-Cube-Chat/](https://mizok.github.io/3d-cube-chat/)
 
 ## Can I take this for commercial use?
 
